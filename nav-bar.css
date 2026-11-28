@@ -1,0 +1,64 @@
+.nav-bar {
+    display: flex;
+    background-color: rgb(38, 38, 38);
+}
+
+.nav-list {
+    display: flex;
+}
+
+.nav-list a {
+    display: block;
+    padding: 1em;
+    text-decoration: none;
+    color: white;
+}
+
+.nav-list a:hover {
+    background-color: rgb(70, 70, 70);
+}
+
+.nav-button {
+    font-size: 2em;
+    padding-inline: 10px;
+    padding-bottom: 3px;
+    border: none;
+    background-color: rgb(38, 38, 38);
+    color: white;
+}
+
+.nav-button {
+    display: none;
+}
+
+@media (max-width: 1000px) {
+    .nav-button {
+        font-size: 2em;
+        padding-inline: 10px;
+        padding-bottom: 3px;
+        border: none;
+        background-color: rgb(38, 38, 38);
+        color: white;
+        display: block;
+        cursor: pointer;
+    }
+    .nav-list {
+        display: none;
+    }
+
+    .nav-button:hover {
+        background-color: rgb(70, 70, 70);
+    }
+
+
+    .drop:hover .nav-list {
+        display: block;
+        position: absolute;
+        right: 1px;
+        background-color: rgb(38, 38, 38);
+    }
+    .nav-bar {
+        justify-content: space-between;
+    }
+
+}
